@@ -1,0 +1,13 @@
+compressor,qytte_product,files,input_bytes,output_bytes,reduction_pct,encode_mib_s,decode_mib_s,verified
+QLz,yes,1,100000071,19168056,80.83,638.6,1153.9,true
+QSwift Flash,yes,1,100000071,18645762,81.35,568.1,1623.5,true
+QSwift Turbo,yes,1,100000071,10816630,89.18,480.3,1235.6,true
+QSwift Maximus,yes,1,100000071,6980662,93.02,2.8,430.8,true
+Zstandard 3,no,1,100000071,10816630,89.18,,,
+Zstandard 19,no,1,100000071,7036547,92.96,,,
+Snappy,no,1,100000071,22756456,77.24,,,
+gzip 6,no,1,100000071,12774944,87.23,,,
+Brotli 5,no,1,100000071,9057133,90.94,,,
+Brotli 11,no,1,100000071,6981548,93.02,,,
+LZO 1X-1,no,1,100000071,21402011,78.60,,,
+LZ4,no,1,100000071,18645753,81.35,,,
