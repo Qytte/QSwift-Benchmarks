@@ -1,16 +1,16 @@
-# QSwift Benchmarks — Four Modes, One Decoder
+# QSwift Benchmarks - Four Modes, One Decoder
 
 Measured, reproducible benchmarks for **QSwift**, Qytte's open-source (MIT) lossless file compressor.
 Website: [qytte.com/qswift](https://qytte.com/qswift) · Sandbox and Compress tools on qytte.com · Free offline program on the Downloads page.
 
-**QSwift is one 4-in-1 package:** four compression modes share a single decoder. `qswift -d` restores any QSwift file from any mode — the format is detected from the file's own bytes, never from its name.
+**QSwift is one 4-in-1 package:** four compression modes share a single decoder. `qswift -d` restores any QSwift file from any mode - the format is detected from the file's own bytes, never from its name.
 
 | Mode | Built for | Headline (30-file reference set) |
 |---|---|---|
-| **QLz** — raw speed | Caches, temporary files, message queues | **618 MiB/s** encode, **1,774 MiB/s** restore, **7.68% smaller than Snappy** |
-| **Flash** — fastest restore | Hot data, game and web assets, read-heavy storage | **2,102 MiB/s** restore — **1.96× Snappy's restore speed** — and **3.66% smaller than LZ4** |
-| **Turbo** — the default | Everyday files, logs, backups, APIs | **12.81% smaller than Zstandard 3**, at **229 MiB/s** encode |
-| **Maximus** — smallest files | Archives, cold storage, distribution | **11.65% smaller than Zstandard 19** and **3.45% smaller than Brotli 11** |
+| **QLz** - raw speed | Caches, temporary files, message queues | **618 MiB/s** encode, **1,774 MiB/s** restore, **7.68% smaller than Snappy** |
+| **Flash** - fastest restore | Hot data, game and web assets, read-heavy storage | **2,102 MiB/s** restore - **1.96× Snappy's restore speed** - and **3.66% smaller than LZ4** |
+| **Turbo** - the default | Everyday files, logs, backups, APIs | **12.81% smaller than Zstandard 3**, at **229 MiB/s** encode |
+| **Maximus** - smallest files | Archives, cold storage, distribution | **11.65% smaller than Zstandard 19** and **3.45% smaller than Brotli 11** |
 
 Every number below comes from a complete compressed file that was restored and checked byte-for-byte, and every per-file run carries its SHA-256.
 
@@ -18,9 +18,9 @@ Every number below comes from a complete compressed file that was restored and c
 
 ## Advantages at a glance
 
-- **One package, four modes, one restore command** — no need to remember which mode made a file.
+- **One package, four modes, one restore command** - no need to remember which mode made a file.
 - **Maximus is smaller than Zstandard 19 on all three test sets**: 11.65% on the reference set, 1.42% on Silesia, 0.79% on ClickBench.
-- **Maximus reaches 93.02% reduction on ClickBench** — 100.00 MB stored in 6.98 MB, also smaller than Brotli 11.
+- **Maximus reaches 93.02% reduction on ClickBench** - 100.00 MB stored in 6.98 MB, also smaller than Brotli 11.
 - **Turbo is 12.81% smaller than Zstandard 3** on everyday files and 13.58% smaller than gzip 6.
 - **Flash restores at up to 2,102 MiB/s** and is smaller than Snappy and LZO on every test set.
 - **QLz is smaller than Snappy on all three test sets** while encoding at 451–639 MiB/s.
@@ -41,7 +41,7 @@ All 43 input files and their SHA-256 hashes are listed in `results/input-files.c
 
 ---
 
-## Complete results — 30-file reference set
+## Complete results - 30-file reference set
 
 | Compressor | Output | Reduction | Encode MiB/s | Restore MiB/s | Encode peak RAM |
 |---|---:|---:|---:|---:|---:|
@@ -58,7 +58,7 @@ All 43 input files and their SHA-256 hashes are listed in `results/input-files.c
 | Snappy | 2.32 MB | 52.91% | 778.9 | 1,072 | 8.5 MiB |
 | LZO 1X-1 | 2.31 MB | 53.26% | 661.5 | 1,007 | 8.1 MiB |
 
-## Complete results — Silesia corpus
+## Complete results - Silesia corpus
 
 | Compressor | Output | Reduction | Encode MiB/s | Restore MiB/s | Encode peak RAM |
 |---|---:|---:|---:|---:|---:|
@@ -75,7 +75,7 @@ All 43 input files and their SHA-256 hashes are listed in `results/input-files.c
 | Snappy | 101.35 MB | 52.18% | 549.1 | 824 | 110.7 MiB |
 | LZO 1X-1 | 100.58 MB | 52.54% | 496.7 | 607 | 105.6 MiB |
 
-## Complete results — ClickBench hits (100 MB)
+## Complete results - ClickBench hits (100 MB)
 
 | Compressor | Output | Reduction | Encode MiB/s | Restore MiB/s | Encode peak RAM |
 |---|---:|---:|---:|---:|---:|
@@ -109,7 +109,7 @@ Every row restored exactly. QSwift rows are in **bold**. All 516 per-file runs (
 
 ---
 
-## Smart Builder — trained profiles for small business files
+## Smart Builder - trained profiles for small business files
 
 Small files repeat the same structure again and again. A Smart Builder profile, trained once on 200 sample files per data type, is shared by every later file. Training and test files never overlap.
 
